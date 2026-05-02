@@ -1,4 +1,4 @@
-Tien len mien Nam v2's rule is simple. The game needs 2 players and takes place on a 1D board consists of Vietnamese countries, specifically `5` of them and ordered as follows:
+Tien len mien Nam v2's rule is simple. The game needs 2 [players](https://github.com/iaminfinityiq/tien-len-mien-nam-v2/wiki/Player) and takes place on a 1D board consists of Vietnamese countries, specifically `5` of them and ordered as follows:
 ```
 Hanoi <=> Thanh Hoa <=> Hue <=> Dak Lak <=> Saigon
 ```
